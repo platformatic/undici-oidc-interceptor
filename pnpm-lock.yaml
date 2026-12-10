@@ -22,8 +22,8 @@ importers:
         specifier: ^11.0.0
         version: 11.0.0
       cleaner-spec-reporter:
-        specifier: ^1.0.3
-        version: 1.0.3
+        specifier: ^3.0.0
+        version: 3.0.1
       eslint:
         specifier: ^9.39.2
         version: 9.39.5(supports-color@7.2.0)
@@ -334,9 +334,9 @@ packages:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
     engines: {node: '>=10'}
 
-  cleaner-spec-reporter@1.0.3:
-    resolution: {integrity: sha512-LgsmrqWRVLcfpyom+A50ukifqg0To+G3UJwKLg/C9r+flm+3MZQQe2MpX4T1fRhMV9VPe+8JuTkGU2gp375G2A==}
-    engines: {node: '>= 22.21.0'}
+  cleaner-spec-reporter@3.0.1:
+    resolution: {integrity: sha512-rufikKjPug56jOgr17HMv2HyAudEKCSs6USzmq/s218uDjGdWlDCDUi2WxMg4xDS9vf1MO7gPbVyx+o/JRZ39A==}
+    engines: {node: '>= 24.0.0'}
 
   cliui@8.0.1:
     resolution: {integrity: sha512-BSeNnyus75C4//NQ9gQt1/csTXyo/8Sb+afLAkzAptFuMsod9HFokGNudZpi/oQV73hnVK+sR+5PVRMd+Dr7YQ==}
@@ -1481,7 +1481,7 @@ snapshots:
       ansi-styles: 4.3.0
       supports-color: 7.2.0
 
-  cleaner-spec-reporter@1.0.3: {}
+  cleaner-spec-reporter@3.0.1: {}
 
   cliui@8.0.1:
     dependencies:
