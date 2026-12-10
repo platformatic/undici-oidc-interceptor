@@ -16,7 +16,7 @@ importers:
         version: 6.3.7
       undici:
         specifier: ^7.0.0
-        version: 7.30.3
+        version: 7.30.5
     devDependencies:
       c8:
         specifier: ^11.0.0
@@ -1114,8 +1114,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  undici@7.30.3:
-    resolution: {integrity: sha512-Zlb+QdzEW3+j3Yt5GyAycC7nFHhrGQaZhK0C65WWslTvEh11sN3G5EkBkboFt+dcNZEGSFuK3XoDSq6YqmXo5Q==}
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   unicorn-magic@0.3.0:
@@ -2249,7 +2249,7 @@ snapshots:
 
   typescript@5.9.3: {}
 
-  undici@7.30.3: {}
+  undici@7.30.5: {}
 
   unicorn-magic@0.3.0: {}
 
